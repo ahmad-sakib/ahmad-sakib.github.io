@@ -869,6 +869,96 @@ html[data-theme="dark"] .highlight pre code span {
   color: #60a5fa !important;
 }
 
+/* Give the Meep tutorial example distinct, high-contrast syntax colors. */
+.meep-code .highlight {
+  background-color: #f2f6f3 !important;
+  border-color: #cbd8d0 !important;
+  border-left: 4px solid #39745e !important;
+  padding-right: 1.25rem !important;
+  padding-bottom: 1.25rem !important;
+  padding-left: 1.25rem !important;
+}
+
+.meep-code .highlight pre,
+.meep-code .highlight pre code,
+.meep-code .highlight pre code span {
+  color: #263b32 !important;
+}
+
+.meep-code .highlight pre code .c,
+.meep-code .highlight pre code .c1,
+.meep-code .highlight pre code .cm {
+  color: #66776e !important;
+  font-style: italic;
+}
+
+.meep-code .highlight pre code .k,
+.meep-code .highlight pre code .kn,
+.meep-code .highlight pre code .kc {
+  color: #a0443f !important;
+  font-weight: 600;
+}
+
+.meep-code .highlight pre code .s,
+.meep-code .highlight pre code .s1,
+.meep-code .highlight pre code .s2 {
+  color: #31734f !important;
+}
+
+.meep-code .highlight pre code .m,
+.meep-code .highlight pre code .mi,
+.meep-code .highlight pre code .mf {
+  color: #9a5c14 !important;
+}
+
+.meep-code .highlight pre code .nc,
+.meep-code .highlight pre code .nf,
+.meep-code .highlight pre code .nb {
+  color: #246a86 !important;
+}
+
+html[data-theme="dark"] .meep-code .highlight {
+  background-color: #17231e !important;
+  border-color: #3b5549 !important;
+  border-left-color: #79b99a !important;
+}
+
+html[data-theme="dark"] .meep-code .highlight pre,
+html[data-theme="dark"] .meep-code .highlight pre code,
+html[data-theme="dark"] .meep-code .highlight pre code span {
+  color: #e0ebe4 !important;
+}
+
+html[data-theme="dark"] .meep-code .highlight pre code .c,
+html[data-theme="dark"] .meep-code .highlight pre code .c1,
+html[data-theme="dark"] .meep-code .highlight pre code .cm {
+  color: #9aada2 !important;
+}
+
+html[data-theme="dark"] .meep-code .highlight pre code .k,
+html[data-theme="dark"] .meep-code .highlight pre code .kn,
+html[data-theme="dark"] .meep-code .highlight pre code .kc {
+  color: #f0a58e !important;
+}
+
+html[data-theme="dark"] .meep-code .highlight pre code .s,
+html[data-theme="dark"] .meep-code .highlight pre code .s1,
+html[data-theme="dark"] .meep-code .highlight pre code .s2 {
+  color: #a7d6a5 !important;
+}
+
+html[data-theme="dark"] .meep-code .highlight pre code .m,
+html[data-theme="dark"] .meep-code .highlight pre code .mi,
+html[data-theme="dark"] .meep-code .highlight pre code .mf {
+  color: #e8bd78 !important;
+}
+
+html[data-theme="dark"] .meep-code .highlight pre code .nc,
+html[data-theme="dark"] .meep-code .highlight pre code .nf,
+html[data-theme="dark"] .meep-code .highlight pre code .nb {
+  color: #8bc9df !important;
+}
+
 /* Dynamic code block header and button overlay */
 .code-header {
   position: absolute;
