@@ -5,6 +5,8 @@ date: 2026-11-02 12:00:00 +0600
 categories: [Computational Photonics, FDTD]
 tags: [meep, fdtd, units, scale-invariance]
 series: meep-fdtd
+series_section: introduction
+series_order: 3
 description: "Understand Meep's unit system through scale invariance, and convert physical lengths, times, and frequencies to Meep units."
 mathjax: true
 toc: true

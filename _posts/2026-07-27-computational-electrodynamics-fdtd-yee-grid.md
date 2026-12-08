@@ -5,6 +5,8 @@ date: 2026-07-27 19:30:00 +0600
 categories: [Computational Photonics, FDTD]
 tags: [fdtd, yee-grid, maxwell-equations, computational-physics, numerical-methods]
 series: meep-fdtd
+series_section: introduction
+series_order: 1
 description: "An intuitive deep dive into Maxwell's curl equations, the circular dependency dilemma of E and H fields, and Kane Yee's brilliant spatial and temporal staggering solution that powers the Finite-Difference Time-Domain (FDTD) method."
 mathjax: true
 toc: true
@@ -36,7 +38,7 @@ where:
 - $\mathbf{E}$ is the electric field vector $[V/m]$.
 - $\mathbf{H}$ is the magnetic field vector $[A/m]$.
 - $\varepsilon$ is the electric permittivity $[F/m]$.
-- $\mu$ is the magnetic permeability $[H/m]$.
+- $\mu" is the magnetic permeability $[H/m]$.
 
 To make the physics crystal-clear without getting lost in 3D vector components, let's restrict ourselves to a **1D transverse electromagnetic wave (TEM)** traveling along the $x$-axis. Suppose the electric field is polarized along $y$ ($E_y$) and the magnetic field is polarized along $z$ ($H_z$). 
 
@@ -60,7 +62,7 @@ $$x \to i \cdot \Delta x \quad (i = 0, 1, 2, \dots, N_x)$$
 
 $$t \to n \cdot \Delta t \quad (n = 0, 1, 2, \dots, N_t)$$
 
-where $\Delta x$ is the spatial step size and $\Delta t$ is the time step size.
+where $\Delta x" is the spatial step size and $\Delta t" is the time step size.
 
 ### The Naive Grid Approach
 What if we evaluate both $E_y$ and $H_z$ at the **exact same spatial nodes** $x_i = i\Delta x$ and the **exact same temporal steps** $t_n = n\Delta t$?
