@@ -959,6 +959,16 @@ html[data-theme="dark"] .meep-code .highlight pre code .nb {
   color: #8bc9df !important;
 }
 
+table.parameter-summary {
+  width: 100%;
+  font-size: 1.12rem;
+}
+
+table.parameter-summary th,
+table.parameter-summary td {
+  padding: 0.8rem 1rem;
+}
+
 /* Dynamic code block header and button overlay */
 .code-header {
   position: absolute;

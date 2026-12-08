@@ -14,7 +14,7 @@ toc_sticky: true
 classes: wide
 ---
 
-# A Wave Propagating in Free Space
+
 
 **Problem:** A plane wave has a free-space wavelength $\lambda_0 = 500\text{ nm}$. Simulate it so that we can see $10$ periods of the wave.
 
@@ -67,6 +67,7 @@ $$\mathbf{R = 16}$$
 | $\lambda_0 = 500\text{ nm}$ | $T_{\text{meep}} = 5$ |
 | $L = 5\ \mu\text{m}$ | $L_{\text{meep}} = 5$ |
 | $T = 16.67\text{ fs}$ | $R = 16$ |
+{: .parameter-summary}
 
 ---
 
@@ -83,7 +84,7 @@ import meep as mp
 import numpy as np
 import matplotlib.pyplot as plt
 
-# ---------- physical -> Meep units (a = 1 μm, c = 1) ----------
+# parameters
 lam_meep   = 0.5                  # 500 nm / 1 μm
 f_meep     = 1 / lam_meep         # = 2
 L_meep     = 10 * lam_meep        # = 5  (10 wavelengths)
@@ -91,10 +92,10 @@ T_meep     = L_meep               # = 5  (since c = 1, T = L/c)
 resolution = 16                   # 8 pixels per wavelength
 dpml       = 1.0                  # PML thickness
 
-# ---------- cell: 1D along z; PML sits INSIDE the cell, so add it on both ends ----------
+# cell
 cell_size = mp.Vector3(0, 0, L_meep + 2 * dpml)
 
-# ---------- source: continuous wave at the left edge of the 5-unit region ----------
+
 sources = [
     mp.Source(
         mp.ContinuousSource(frequency=f_meep),
@@ -119,7 +120,7 @@ sim = mp.Simulation(
 sim.run(until=T_meep)
 print("time steps taken:", sim.timestep())     # ≈ 160
 
-# ---------- plot the field at t = 5 ----------
+
 ex = sim.get_array(center=mp.Vector3(), size=cell_size, component=mp.Ex)
 z  = np.linspace(-cell_size.z / 2, cell_size.z / 2, len(ex))
 
