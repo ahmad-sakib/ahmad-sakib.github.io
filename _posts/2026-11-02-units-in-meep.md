@@ -30,33 +30,23 @@ To understand the unit system, it helps to first look at the **scale invariance 
 
 Consider the one-dimensional wave equation in vacuum:
 
-$$
-\frac{\partial^2 E}{\partial x^2} = \frac{1}{c^2}\frac{\partial^2 E}{\partial t^2}
-$$
+$\frac{\partial^2 E}{\partial x^2} = \frac{1}{c^2}\frac{\partial^2 E}{\partial t^2}$
 
 Introduce normalized coordinates using a characteristic length $a$:
 
-$$
-x' = \frac{x}{a}, \qquad t' = \frac{ct}{a}
-$$
+$x' = \frac{x}{a}, \qquad t' = \frac{ct}{a}$
 
 The derivatives become:
 
-$$
-\frac{\partial}{\partial x} = \frac{1}{a}\frac{\partial}{\partial x'}, \qquad \frac{\partial}{\partial t} = \frac{c}{a}\frac{\partial}{\partial t'}
-$$
+$\frac{\partial}{\partial x} = \frac{1}{a}\frac{\partial}{\partial x'}, \qquad \frac{\partial}{\partial t} = \frac{c}{a}\frac{\partial}{\partial t'}$
 
 Substituting these into the wave equation gives:
 
-$$
-\frac{1}{a^2}\frac{\partial^2 E}{\partial x'^2} = \frac{1}{c^2}\cdot\frac{c^2}{a^2}\,\frac{\partial^2 E}{\partial t'^2}
-$$
+$\frac{1}{a^2}\frac{\partial^2 E}{\partial x'^2} = \frac{1}{c^2}\cdot\frac{c^2}{a^2}\,\frac{\partial^2 E}{\partial t'^2}$
 
 Cancel the common factor:
 
-$$
-\boxed{\frac{\partial^2 E}{\partial x'^2} = \frac{\partial^2 E}{\partial t'^2}}
-$$
+$\boxed{\frac{\partial^2 E}{\partial x'^2} = \frac{\partial^2 E}{\partial t'^2}}$
 
 The speed of light has disappeared from the equation. In these normalized units, its numerical value is **one**.
 
@@ -66,41 +56,29 @@ The speed of light has disappeared from the equation. In these normalized units,
 
 Choose a characteristic length:
 
-$$
-a = 1\,\mu\text{m} = 1\times10^{-6}\ \text{m}
-$$
+$a = 1\,\mu\text{m} = 1\times10^{-6}\ \text{m}$
 
 This defines one Meep unit of length. The choice is ours; another convenient length could be used instead.
 
 Define the unit of time as the time light takes to travel this distance:
 
-$$
-\boxed{t_0 = \frac{a}{c}}
-$$
+$\boxed{t_0 = \frac{a}{c}}$
 
 For $a=1\,\mu\text{m}$:
 
-$$
-t_0 = \frac{10^{-6}}{299792458} \approx 3.336\times10^{-15}\ \text{s}
-$$
+$t_0 = \frac{10^{-6}}{299792458} \approx 3.336\times10^{-15}\ \text{s}$
 
 Therefore:
 
-$$
-\boxed{t_0 \approx 3.336\ \text{fs}}
-$$
+$\boxed{t_0 \approx 3.336\ \text{fs}}$
 
 In one Meep time unit, light travels:
 
-$$
-299792458 \times 3.336\times10^{-15} \approx 1\ \mu\text{m}
-$$
+$299792458 \times 3.336\times10^{-15} \approx 1\ \mu\text{m}$
 
 That is exactly one length unit, so the numerical value of the speed of light is:
 
-$$
-\boxed{c = \frac{1\ \text{length unit}}{1\ \text{time unit}} = 1}
-$$
+$\boxed{c = \frac{1\ \text{length unit}}{1\ \text{time unit}} = 1}$
 
 The physical speed of light has not changed. We chose units of distance and time that make its numerical value equal to one.
 
@@ -108,9 +86,7 @@ The physical speed of light has not changed. We chose units of distance and time
 
 Suppose a car travels at $60\ \text{km/hour}$. Choose one length unit to be $a=1\ \text{km}$, and define the time unit as the time needed to travel that length:
 
-$$
-t_0 = \frac{a}{v} = \frac{1\ \text{km}}{60\ \text{km/hour}} = \frac{1}{60}\ \text{hour} = 1\ \text{minute}
-$$
+$t_0 = \frac{a}{v} = \frac{1\ \text{km}}{60\ \text{km/hour}} = \frac{1}{60}\ \text{hour} = 1\ \text{minute}$
 
 In these units, the car's speed is one length unit per time unit. The car did not change speed; only the units used to describe its motion changed.
 
@@ -122,35 +98,25 @@ For a fuller discussion of scale invariance in electromagnetism, see *Photonic C
 
 Let $a$ be the characteristic length represented by one Meep length unit, and let $\lambda$ be a physical wavelength. The wavelength entered in Meep is:
 
-$$
-\boxed{\lambda_{\text{Meep}} = \frac{\lambda}{a}}
-$$
+$\boxed{\lambda_{\text{Meep}} = \frac{\lambda}{a}}$
 
 For example, if $a=1\,\mu\text{m}$ and $\lambda=1.55\,\mu\text{m}$, then $\lambda_{\text{Meep}}=1.55$.
 
 The corresponding unit of time is:
 
-$$
-\boxed{t_0 = \frac{a}{c}}
-$$
+$\boxed{t_0 = \frac{a}{c}}$
 
 If $t$ is a physical time in seconds, its numerical value in Meep time units is:
 
-$$
-\boxed{t_{\text{Meep}} = t\,\frac{c}{a}}
-$$
+$\boxed{t_{\text{Meep}} = t\,\frac{c}{a}}$
 
 Likewise, a physical frequency $f$ in hertz is converted to Meep frequency by:
 
-$$
-\boxed{f_{\text{Meep}} = f\,\frac{a}{c}}
-$$
+$\boxed{f_{\text{Meep}} = f\,\frac{a}{c}}$
 
 Since $c=f\lambda$:
 
-$$
-\boxed{f_{\text{Meep}} = \frac{1}{\lambda_{\text{Meep}}}}
-$$
+$\boxed{f_{\text{Meep}} = \frac{1}{\lambda_{\text{Meep}}}}$
 
 This is why a wavelength of $1.55$ Meep length units corresponds to a frequency of $1/1.55$ Meep frequency units.
 

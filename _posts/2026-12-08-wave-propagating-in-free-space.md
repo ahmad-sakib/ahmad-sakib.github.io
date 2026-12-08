@@ -22,11 +22,11 @@ classes: wide
 
 First, choose a characteristic length:
 
-$$a = 1\ \mu\text{m}$$
+$a = 1\ \mu\text{m}$
 
-$$\therefore \lambda_{0_{\text{meep}}} = \frac{500 \times 10^{-9}}{1 \times 10^{-6}} = 5 \times 10^{-7 + 6} = 0.5$$
+$\therefore \lambda_{0_{\text{meep}}} = \frac{500 \times 10^{-9}}{1 \times 10^{-6}} = 5 \times 10^{-7 + 6} = 0.5$
 
-$$\therefore f_{\text{meep}} = \frac{a}{\lambda_{0_{\text{meep}}}} = \frac{1}{0.5} = 2$$
+$\therefore f_{\text{meep}} = \frac{a}{\lambda_{0_{\text{meep}}}} = \frac{1}{0.5} = 2$
 
 Since we need to simulate $10$ periods of the wave, we need $10$ times the wavelength:
 
@@ -41,15 +41,15 @@ Now, how long should our simulation run? Let's say we want to watch the plane wa
 
 Since this is free space, the plane wave travels at speed $c$, and it has to travel $10$ wavelengths ($L = 5\ \mu\text{m}$):
 
-$$L = cT$$
+$L = cT$
 
-$$T = \frac{L}{c} = \frac{5\ \mu\text{m}}{3 \times 10^8\text{ m s}^{-1}} = \frac{5 \times 10^{-6}}{3 \times 10^8\text{ m s}^{-1}} = 1.667 \times 10^{-14}\text{ s} = 16.67 \times 10^{-15}\text{ s}$$
+$T = \frac{L}{c} = \frac{5\ \mu\text{m}}{3 \times 10^8\text{ m s}^{-1}} = \frac{5 \times 10^{-6}}{3 \times 10^8\text{ m s}^{-1}} = 1.667 \times 10^{-14}\text{ s} = 16.67 \times 10^{-15}\text{ s}$
 
-$$\mathbf{T = 16.67\text{ fs}}$$
+$\mathbf{T = 16.67\text{ fs}}$
 
 Converting to Meep time units:
 
-$$\therefore T_{\text{meep}} = T \div \frac{a}{c} = 16.67 \times 10^{-15} \div \frac{10^{-6}}{3 \times 10^8} = \mathbf{5\text{ Meep time units}}$$
+$\therefore T_{\text{meep}} = T \div \frac{a}{c} = 16.67 \times 10^{-15} \div \frac{10^{-6}}{3 \times 10^8} = \mathbf{5\text{ Meep time units}}$
 
 ---
 
@@ -57,9 +57,9 @@ $$\therefore T_{\text{meep}} = T \div \frac{a}{c} = 16.67 \times 10^{-15} \div \
 
 For spatial resolution $R$:
 
-$$R > 8 \times \frac{a}{\lambda} = 8 \times \frac{1\ \mu\text{m}}{0.5\ \mu\text{m}}$$
+$R > 8 \times \frac{a}{\lambda} = 8 \times \frac{1\ \mu\text{m}}{0.5\ \mu\text{m}}$
 
-$$\mathbf{R = 16}$$
+$\mathbf{R = 16}$
 
 | Physical Parameters | Meep Simulation Parameters |
 | --- | --- |
@@ -138,8 +138,8 @@ plt.show()
 
 ## 5. Time Step Calculation
 
-$$\Delta t = \frac{S}{R} \times \frac{a}{c} = \frac{0.5}{16} \times \frac{1 \times 10^{-6}}{3 \times 10^8} = \frac{1}{32} \times 0.33 \times 10^{-14} = 0.104\text{ fs}$$
+$\Delta t = \frac{S}{R} \times \frac{a}{c} = \frac{0.5}{16} \times \frac{1 \times 10^{-6}}{3 \times 10^8} = \frac{1}{32} \times 0.33 \times 10^{-14} = 0.104\text{ fs}$
 
-$$\text{Number of time steps} = \frac{16.67}{0.104} \approx 160$$
+$\text{Number of time steps} = \frac{16.67}{0.104} \approx 160$
 
 ---
