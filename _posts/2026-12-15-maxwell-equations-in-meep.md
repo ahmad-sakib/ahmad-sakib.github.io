@@ -6,7 +6,7 @@ categories: [Computational Photonics, FDTD]
 tags: [meep, fdtd, maxwell-equations, electromagnetics]
 series: meep-fdtd
 series_section: introduction
-series_order: 4
+series_order: 3
 description: "Introduce Maxwell's equations and explain why Meep writes them differently."
 mathjax: true
 toc: true
